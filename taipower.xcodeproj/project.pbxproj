@@ -6,8 +6,15 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		BE89CD812FCD8C3B004B02B1 /* PowerCharts.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE89CD802FCD8C3B004B02B1 /* PowerCharts.swift */; };
+		BE89CD832FCD9346004B02B1 /* PowerDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE89CD822FCD9346004B02B1 /* PowerDataService.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		BE89CD5E2FCD7D04004B02B1 /* taipower.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = taipower.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BE89CD802FCD8C3B004B02B1 /* PowerCharts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PowerCharts.swift; sourceTree = "<group>"; };
+		BE89CD822FCD9346004B02B1 /* PowerDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PowerDataService.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -34,6 +41,8 @@
 			children = (
 				BE89CD602FCD7D04004B02B1 /* taipower */,
 				BE89CD5F2FCD7D04004B02B1 /* Products */,
+				BE89CD802FCD8C3B004B02B1 /* PowerCharts.swift */,
+				BE89CD822FCD9346004B02B1 /* PowerDataService.swift */,
 			);
 			sourceTree = "<group>";
 		};
@@ -119,6 +128,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BE89CD832FCD9346004B02B1 /* PowerDataService.swift in Sources */,
+				BE89CD812FCD8C3B004B02B1 /* PowerCharts.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
